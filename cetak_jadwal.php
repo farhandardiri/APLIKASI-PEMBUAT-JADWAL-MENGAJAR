@@ -1,3 +1,4 @@
+
 <?php
 require_once 'config/database.php';
 
@@ -195,4 +196,5 @@ if (isset($_GET['mode']) && $_GET['mode'] == 'semua_kelas') {
     </div>
     <?php endif; ?>
 </body>
+>>>>>>> a74b4d1732d4286c3910e500418ce6776e7b5430
 </html>
